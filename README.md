@@ -20,6 +20,16 @@
 
 <br/><br/>
 
+### contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karahanlichrist/karahanlichrist/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karahanlichrist/karahanlichrist/output/snake-light.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/karahanlichrist/karahanlichrist/output/snake.svg" />
+</picture>
+
+<br/><br/>
+
 ![profile views](https://komarev.com/ghpvc/?username=karahanlichrist&style=flat-square&color=7aa2f7&label=views)
 
 </div>
