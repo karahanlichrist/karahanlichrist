@@ -1,148 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-label="Mete Karahanlı solar system">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Mete Karahanlı — Solar System">
   <defs>
-    <radialGradient id="space" cx="50%" cy="50%" r="80%">
-      <stop offset="0%" stop-color="#101735"/>
-      <stop offset="60%" stop-color="#0a1024"/>
-      <stop offset="100%" stop-color="#05070f"/>
+    <radialGradient id="space" cx="35%" cy="45%" r="90%">
+      <stop offset="0%"  stop-color="#1b1f4a"/>
+      <stop offset="45%" stop-color="#0a0e26"/>
+      <stop offset="100%" stop-color="#03050e"/>
     </radialGradient>
-    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fff2b3"/>
-      <stop offset="40%" stop-color="#ffb347"/>
-      <stop offset="100%" stop-color="#ff6a3d" stop-opacity="0.2"/>
+    <radialGradient id="nebula" cx="80%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fff5c2"/>
-      <stop offset="70%" stop-color="#ffb84d"/>
-      <stop offset="100%" stop-color="#ff7a3d"/>
+    <radialGradient id="nebula2" cx="15%" cy="85%" r="35%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
     </radialGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+    <radialGradient id="corona" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#fff3b0" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#ffb347" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#ff6a3d" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ff3d2d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunCore" cx="45%" cy="40%" r="60%">
+      <stop offset="0%"  stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#ffe59a"/>
+      <stop offset="70%" stop-color="#ffa03a"/>
+      <stop offset="100%" stop-color="#ff5a1f"/>
+    </radialGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8AB4F8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#cdd6f4" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <filter id="bigGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
     <style>
-      .label { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #cdd6f4; }
-      .orbit { fill: none; stroke: #8AB4F8; stroke-opacity: 0.18; stroke-dasharray: 2 4; }
-      .star  { fill: #e8ecff; }
+      .label { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, monospace; font-size: 12px; fill: #e8ecff; letter-spacing: 0.5px; }
+      .sub   { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; fill: #8AB4F8; opacity: 0.7; }
+      .ring  { fill: none; stroke: #8AB4F8; stroke-opacity: 0.14; }
+      .ring2 { fill: none; stroke: #a78bfa; stroke-opacity: 0.08; stroke-dasharray: 1 3; }
+      .star  { fill: #f0f4ff; }
+      .brand { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 700; }
     </style>
   </defs>
 
   <!-- backdrop -->
-  <rect width="820" height="420" fill="url(#space)"/>
+  <rect width="1200" height="520" fill="url(#space)"/>
+  <rect width="1200" height="520" fill="url(#nebula)"/>
+  <rect width="1200" height="520" fill="url(#nebula2)"/>
 
-  <!-- starfield -->
-  <g opacity="0.85">
-    <circle class="star" cx="40"  cy="60"  r="0.8"/>
-    <circle class="star" cx="120" cy="30"  r="1.2"/>
-    <circle class="star" cx="200" cy="90"  r="0.6"/>
-    <circle class="star" cx="300" cy="40"  r="0.9"/>
-    <circle class="star" cx="380" cy="80"  r="0.7"/>
-    <circle class="star" cx="500" cy="25"  r="1.1"/>
-    <circle class="star" cx="600" cy="70"  r="0.8"/>
-    <circle class="star" cx="700" cy="45"  r="1.3"/>
-    <circle class="star" cx="780" cy="90"  r="0.6"/>
-    <circle class="star" cx="60"  cy="350" r="1.0"/>
-    <circle class="star" cx="150" cy="380" r="0.7"/>
-    <circle class="star" cx="260" cy="340" r="1.2"/>
-    <circle class="star" cx="420" cy="390" r="0.9"/>
-    <circle class="star" cx="560" cy="360" r="0.8"/>
-    <circle class="star" cx="680" cy="400" r="1.1"/>
-    <circle class="star" cx="760" cy="330" r="0.7"/>
-    <circle class="star" cx="35"  cy="210" r="0.9"/>
-    <circle class="star" cx="790" cy="220" r="1.0"/>
-    <circle class="star" cx="100" cy="150" r="0.6"/>
-    <circle class="star" cx="720" cy="160" r="0.8"/>
-    <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
+  <!-- distant stars -->
+  <g opacity="0.95">
+    <g>
+      <circle class="star" cx="80"   cy="60"  r="0.9"/>
+      <circle class="star" cx="210"  cy="40"  r="1.4"/>
+      <circle class="star" cx="320"  cy="90"  r="0.6"/>
+      <circle class="star" cx="430"  cy="30"  r="1.1"/>
+      <circle class="star" cx="540"  cy="80"  r="0.8"/>
+      <circle class="star" cx="660"  cy="45"  r="1.3"/>
+      <circle class="star" cx="780"  cy="25"  r="0.7"/>
+      <circle class="star" cx="910"  cy="75"  r="1.0"/>
+      <circle class="star" cx="1030" cy="35"  r="1.2"/>
+      <circle class="star" cx="1130" cy="85"  r="0.8"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle class="star" cx="60"   cy="440" r="1.1"/>
+      <circle class="star" cx="180"  cy="470" r="0.7"/>
+      <circle class="star" cx="300"  cy="430" r="1.3"/>
+      <circle class="star" cx="440"  cy="480" r="0.8"/>
+      <circle class="star" cx="580"  cy="450" r="1.0"/>
+      <circle class="star" cx="720"  cy="490" r="1.2"/>
+      <circle class="star" cx="860"  cy="440" r="0.6"/>
+      <circle class="star" cx="990"  cy="470" r="1.1"/>
+      <circle class="star" cx="1110" cy="430" r="0.9"/>
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="5.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle class="star" cx="40"   cy="240" r="0.8"/>
+      <circle class="star" cx="130"  cy="180" r="1.0"/>
+      <circle class="star" cx="1160" cy="260" r="1.1"/>
+      <circle class="star" cx="1080" cy="180" r="0.7"/>
+      <circle class="star" cx="1150" cy="340" r="0.9"/>
+      <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.3s" repeatCount="indefinite"/>
+    </g>
   </g>
 
-  <!-- orbit rings -->
-  <g transform="translate(410 210)">
-    <circle class="orbit" r="70"/>
-    <circle class="orbit" r="110"/>
-    <circle class="orbit" r="150"/>
-    <circle class="orbit" r="195"/>
-    <circle class="orbit" r="245"/>
-    <circle class="orbit" r="295"/>
+  <!-- central system -->
+  <g transform="translate(600 260)">
+    <!-- orbit rings -->
+    <ellipse class="ring"  rx="90"  ry="34"/>
+    <ellipse class="ring"  rx="140" ry="52"/>
+    <ellipse class="ring"  rx="195" ry="72"/>
+    <ellipse class="ring"  rx="255" ry="94"/>
+    <ellipse class="ring"  rx="320" ry="118"/>
+    <ellipse class="ring2" rx="385" ry="142"/>
 
-    <!-- sun -->
-    <circle r="58" fill="url(#sun)" opacity="0.55"/>
-    <circle r="36" fill="url(#sunCore)" filter="url(#glow)">
-      <animate attributeName="r" values="34;38;34" dur="3.6s" repeatCount="indefinite"/>
+    <!-- sun corona -->
+    <circle r="110" fill="url(#corona)"/>
+    <circle r="70"  fill="#ff8a3d" opacity="0.25" filter="url(#bigGlow)"/>
+    <!-- sun core -->
+    <circle r="48" fill="url(#sunCore)" filter="url(#softGlow)">
+      <animate attributeName="r" values="46;52;46" dur="4.2s" repeatCount="indefinite"/>
     </circle>
-    <text y="4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" font-weight="700" fill="#2b1a06">M</text>
+    <!-- sun flares (surface detail) -->
+    <circle r="40" fill="none" stroke="#fff4c7" stroke-width="0.4" opacity="0.5"/>
+    <circle cx="-14" cy="-10" r="3" fill="#fff8d6" opacity="0.7"/>
+    <circle cx="12"  cy="8"   r="2" fill="#ffd27a" opacity="0.6"/>
+    <circle cx="6"   cy="-16" r="1.6" fill="#fff8d6" opacity="0.6"/>
+    <text y="5" text-anchor="middle" class="brand" font-size="22" fill="#2b1206">M</text>
 
-    <!-- TypeScript planet, orbit 70 -->
+    <!-- ORBIT 1: TypeScript (fast inner) -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
-      <g transform="translate(70 0)">
-        <circle r="8" fill="#3178c6"/>
-        <circle r="8" fill="none" stroke="#8AB4F8" stroke-opacity="0.4" stroke-width="0.5"/>
-        <text class="label" x="12" y="3">TypeScript</text>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
+      <g transform="translate(90 0)">
+        <rect x="-10" y="-10" width="20" height="20" rx="3" fill="#3178c6"/>
+        <text class="brand" x="0" y="4" text-anchor="middle" font-size="11" fill="#fff">TS</text>
+        <text class="label" x="15" y="4">TypeScript</text>
       </g>
     </g>
 
-    <!-- Python planet, orbit 110 -->
+    <!-- ORBIT 2: Python -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="14s" repeatCount="indefinite"/>
-      <g transform="translate(110 0)">
-        <circle r="7" fill="#ffd43b"/>
-        <circle r="7" fill="none" stroke="#3776ab" stroke-width="0.8"/>
-        <text class="label" x="11" y="3">Python</text>
+      <animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="16s" repeatCount="indefinite"/>
+      <g transform="translate(140 0)">
+        <circle r="11" fill="#3776ab"/>
+        <path d="M-7 -4 Q-7 -9 -2 -9 L5 -9 Q8 -9 8 -6 L8 0 Q8 3 5 3 L-2 3 Q-5 3 -5 6 L-5 9 Q-5 11 -2 11 L5 11 Q10 11 10 6 L10 0" fill="none" stroke="#ffd43b" stroke-width="2" stroke-linecap="round"/>
+        <text class="label" x="15" y="4">Python</text>
       </g>
     </g>
 
-    <!-- React planet, orbit 150 -->
+    <!-- ORBIT 3: React -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="150" to="510" dur="19s" repeatCount="indefinite"/>
-      <g transform="translate(150 0)">
-        <circle r="6" fill="#0a1024" stroke="#61dafb" stroke-width="1.2"/>
-        <ellipse cx="0" cy="0" rx="12" ry="4" fill="none" stroke="#61dafb" stroke-width="0.7" opacity="0.8"/>
-        <ellipse cx="0" cy="0" rx="12" ry="4" fill="none" stroke="#61dafb" stroke-width="0.7" opacity="0.8" transform="rotate(60)"/>
-        <ellipse cx="0" cy="0" rx="12" ry="4" fill="none" stroke="#61dafb" stroke-width="0.7" opacity="0.8" transform="rotate(120)"/>
-        <text class="label" x="16" y="3">React</text>
-      </g>
-    </g>
-
-    <!-- Next.js planet, orbit 195 -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="24s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" from="150" to="510" dur="22s" repeatCount="indefinite"/>
       <g transform="translate(195 0)">
-        <circle r="9" fill="#0b1020" stroke="#ffffff" stroke-width="1.2"/>
-        <text x="0" y="3" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="700" fill="#ffffff">N</text>
-        <text class="label" x="13" y="3">Next.js</text>
+        <ellipse rx="14" ry="5" fill="none" stroke="#61dafb" stroke-width="1.1"/>
+        <ellipse rx="14" ry="5" fill="none" stroke="#61dafb" stroke-width="1.1" transform="rotate(60)"/>
+        <ellipse rx="14" ry="5" fill="none" stroke="#61dafb" stroke-width="1.1" transform="rotate(120)"/>
+        <circle r="3" fill="#61dafb"/>
+        <text class="label" x="18" y="4">React</text>
       </g>
     </g>
 
-    <!-- Tailwind planet, orbit 245 -->
+    <!-- ORBIT 4: Next.js -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="300" to="660" dur="30s" repeatCount="indefinite"/>
-      <g transform="translate(245 0)">
-        <circle r="8" fill="#38bdf8"/>
-        <circle r="3" fill="#0b1020" cx="-2" cy="-1"/>
-        <text class="label" x="12" y="3">Tailwind</text>
+      <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="28s" repeatCount="indefinite"/>
+      <g transform="translate(255 0)">
+        <circle r="13" fill="#0b1020" stroke="#ffffff" stroke-width="1.4"/>
+        <path d="M-5 -6 L-5 6 M-5 -6 L5 7" stroke="#ffffff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <circle cx="5" cy="-4" r="1.2" fill="#ffffff"/>
+        <text class="label" x="17" y="4">Next.js</text>
       </g>
     </g>
 
-    <!-- Node.js planet (with ring), orbit 295 -->
+    <!-- ORBIT 5: Tailwind -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="20" to="380" dur="38s" repeatCount="indefinite"/>
-      <g transform="translate(295 0)">
-        <ellipse cx="0" cy="0" rx="14" ry="3" fill="none" stroke="#68a063" stroke-width="1" opacity="0.7"/>
-        <circle r="9" fill="#68a063"/>
-        <text class="label" x="18" y="3">Node.js</text>
+      <animateTransform attributeName="transform" type="rotate" from="300" to="660" dur="34s" repeatCount="indefinite"/>
+      <g transform="translate(320 0)">
+        <circle r="12" fill="#0b1020"/>
+        <path d="M-9 -2 Q-6 -8 0 -5 Q6 -2 9 -4 Q7 2 1 -1 Q-5 -4 -9 -2 Z" fill="#38bdf8"/>
+        <path d="M-9 4 Q-6 -2 0 1 Q6 4 9 2 Q7 8 1 5 Q-5 2 -9 4 Z" fill="#38bdf8" opacity="0.7"/>
+        <text class="label" x="16" y="4">Tailwind</text>
       </g>
     </g>
 
-    <!-- comet (recent push) -->
+    <!-- ORBIT 6: Node.js (outer, slow) -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="11s" repeatCount="indefinite"/>
-      <g transform="translate(330 0)">
-        <line x1="0" y1="0" x2="22" y2="0" stroke="#8AB4F8" stroke-width="1.2" opacity="0.9"/>
-        <line x1="0" y1="0" x2="34" y2="0" stroke="#8AB4F8" stroke-width="0.6" opacity="0.4"/>
-        <circle r="2.5" fill="#cdd6f4"/>
+      <animateTransform attributeName="transform" type="rotate" from="20" to="380" dur="44s" repeatCount="indefinite"/>
+      <g transform="translate(385 0)">
+        <ellipse rx="20" ry="4" fill="none" stroke="#68a063" stroke-width="0.8" opacity="0.5"/>
+        <polygon points="0,-13 11,-6 11,7 0,14 -11,7 -11,-6" fill="#68a063"/>
+        <polygon points="0,-13 11,-6 11,7 0,14 -11,7 -11,-6" fill="none" stroke="#9ed38a" stroke-width="0.6"/>
+        <text class="brand" x="0" y="4" text-anchor="middle" font-size="9" fill="#0b1020">JS</text>
+        <text class="label" x="18" y="4">Node.js</text>
+      </g>
+    </g>
+
+    <!-- COMET (recent push) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="13s" repeatCount="indefinite"/>
+      <g transform="translate(350 0)">
+        <line x1="0" y1="0" x2="60" y2="0" stroke="url(#trail)" stroke-width="1.6"/>
+        <line x1="0" y1="0" x2="90" y2="0" stroke="url(#trail)" stroke-width="0.6" opacity="0.35"/>
+        <circle r="3" fill="#cdd6f4" filter="url(#softGlow)"/>
       </g>
     </g>
   </g>
 
-  <!-- footer tag -->
-  <text x="410" y="408" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#8AB4F8" opacity="0.6">karahanlichrist · planets are languages · comets are recent pushes</text>
+  <!-- top-left signature -->
+  <g transform="translate(40 50)">
+    <text class="label" font-size="22" font-weight="600" fill="#e8ecff">karahanlichrist</text>
+    <text class="sub" y="22">// Mete Karahanlı · Ankara · karahanli.dev</text>
+  </g>
+
+  <!-- bottom-right tagline -->
+  <g transform="translate(1160 490)" text-anchor="end">
+    <text class="sub">planets are languages · comets are recent pushes</text>
+  </g>
 </svg>
