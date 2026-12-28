@@ -1,71 +1,43 @@
-<div align="center">
+### `~ $ whoami`
 
-<img src="./solar.svg" alt="solar system" width="100%"/>
-
-</div>
-
-<br/>
-
-### `// about`
-
-```ts
-const mete = {
-  name:   "Mete Karahanlı",
-  orbit:  "Ankara, TR",
-  site:   "karahanli.dev",
-  stack:  ["TypeScript", "Python", "React", "Next.js", "Tailwind", "Node.js"],
-  mood:   "sun at the center, languages in orbit",
-};
+```text
+mete karahanlı — hmm
+location    ankara
+site        karahanli.dev
 ```
 
-<br/>
-
-### `// projects`
+### `~ $ ls projects --sort=stars`
 
 <table>
-<tr>
-<td width="50%">
-
-<a href="https://github.com/karahanlichrist/ashlyn">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=karahanlichrist&repo=ashlyn&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=8AB4F8&icon_color=a78bfa&text_color=cdd6f4"/>
-</a>
-
-</td>
-<td width="50%">
-
-<a href="https://github.com/karahanlichrist/rplace-bot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=karahanlichrist&repo=rplace-bot&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=8AB4F8&icon_color=a78bfa&text_color=cdd6f4"/>
-</a>
-
-</td>
-</tr>
+<thead><tr><th align="left">Project</th><th align="left">About</th><th align="right">★</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/karahanlichrist/karahanlichrist">karahanlichrist</a></td><td align="left">—</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/karahanlichrist/rplace-bot">rplace-bot</a></td><td align="left">—</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/karahanlichrist/ashlyn">ashlyn</a></td><td align="left">Tourism</td><td align="right">0</td></tr>
+</tbody>
 </table>
 
-<br/>
+### `~ $ cat stack.txt`
 
-### `// stack`
+```text
+typescript  ████████████████████  69%
+css         ███                   10%
+html        ███                    9%
+python      ██                     7%
+javascript  █                      5%
+```
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,nodejs,docker,linux,git&theme=dark&perline=10"/>
-</p>
+### `~ $ stats`
 
-<br/>
+```text
+repositories   3
+stars          0
+followers      0
+contributions  2 (last 12 months)
+```
 
-### `// orbit log`
+### `~ $ contact`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karahanlichrist&theme=react-dark&bg_color=0b1020&color=8AB4F8&line=a78bfa&point=cdd6f4&area=true&hide_border=true&custom_title=contribution%20graph" width="100%"/>
+<a href="https://github.com/karahanlichrist">GitHub</a> · <a href="https://karahanli.dev">Website</a>
 
-<br/>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=karahanlichrist&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=8AB4F8&icon_color=a78bfa&text_color=cdd6f4&ring_color=8AB4F8" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karahanlichrist&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=8AB4F8&text_color=cdd6f4&langs_count=6" height="170"/>
-</p>
-
-<br/>
-
-### `// signal`
-
-<a href="https://karahanli.dev">karahanli.dev</a> · <a href="https://github.com/karahanlichrist">github</a>
-
-<sub><i>still water, deep orbit</i></sub>
+<sub>Plain Terminal · every line is real data · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=karahanlichrist">GitSkins</a></sub>
