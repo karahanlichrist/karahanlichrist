@@ -40,4 +40,3 @@ contributions  2 (last 12 months)
 
 <a href="https://github.com/karahanlichrist">GitHub</a> · <a href="https://karahanli.dev">Website</a>
 
-<sub>Plain Terminal · every line is real data · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=karahanlichrist">GitSkins</a></sub>
